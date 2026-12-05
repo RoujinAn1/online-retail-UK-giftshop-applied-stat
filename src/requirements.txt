@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy
+scipy
+statsmodels
+scikit-learn
+openpyxl
