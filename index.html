@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Gift Shop Ledger: £9.7M of Online Retail, Analyzed</title>
-<meta name="description" content="541K transactions and £9.7M from a UK online gift shop: interactive sales trends, FDR-tested seasonality, market-basket analysis and a recommender. By Roujin An.">
+<meta name="description" content="Interactive data browser for the UCI Online Retail dataset (UK gift wholesaler, Dec 2010 – Dec 2011; 541K transactions, £9.7M revenue): sales trends with country and date filters, product explorer, seasonality tests with FDR control, market basket analysis and a cart recommender. Analysis by Roujin An.">
 <meta name="author" content="Roujin An">
 <meta property="og:type" content="website">
 <meta property="og:title" content="The Gift Shop Ledger: 541K sales and £9.7M, wrapped in data">
-<meta property="og:description" content="541K transactions and £9.7M from a UK online gift shop: interactive sales trends, FDR-tested seasonality, market-basket analysis and a recommender. By Roujin An.">
+<meta property="og:description" content="Interactive data browser for the UCI Online Retail dataset (UK gift wholesaler, Dec 2010 – Dec 2011; 541K transactions, £9.7M revenue): sales trends with country and date filters, product explorer, seasonality tests with FDR control, market basket analysis and a cart recommender. Analysis by Roujin An.">
 <meta name="twitter:card" content="summary">
 <script>/* d3 v7.9.0, ISC license, see src/vendor/LICENSE-d3.txt */
 // https://d3js.org v7.9.0 Copyright 2010-2023 Mike Bostock
@@ -258,7 +258,7 @@ details.more summary{cursor:pointer;font-weight:800;color:var(--green);font-size
   <div class="hero-kicker"><svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><path d="M11 8C7 2 1 1 1 5s5 5 10 3zM11 8c4-6 10-7 10-3s-5 5-10 3z" fill="#d7263d" stroke="#e8b33f" stroke-width="1.5"/><circle cx="11" cy="8" r="2.4" fill="#e8b33f"/></svg>Online Retail Transactions · UK gift wholesaler · Dec 2010 – Dec 2011</div>
   <h1>A year of gifts, <em>wrapped</em> in data</h1>
   <p class="lede">Every line item sold by a UK online gift shop over one year: 541,909 lines, 4,223 products, 38 countries. Explore what sold, when it sold, and what sold together.</p>
-  <div class="byline">Analysis by <b>Roujin An</b> · Applied Statistics &amp; Data Science I (EN.553.413/613) · Data: <a href="https://archive.ics.uci.edu/dataset/352/online-retail" target="_blank" rel="noopener">UCI Machine Learning Repository #352</a></div>
+  <div class="byline">Analysis by <b>Roujin An</b> · Applied Statistics &amp; Data Science I (EN.553.413/613) · Data: Chen (2015), <a href="https://archive.ics.uci.edu/dataset/352/online+retail" target="_blank" rel="noopener">UCI Machine Learning Repository</a>, <a href="https://doi.org/10.24432/C5BW33" target="_blank" rel="noopener">doi:10.24432/C5BW33</a></div>
   <div id="shelf" role="img" aria-label="Monthly net revenue drawn as gift boxes on a shelf; November 2011 is the tallest at £1.46 million"></div>
   <div class="kpis" id="kpis"></div>
 </div></header>
@@ -490,10 +490,40 @@ details.more summary{cursor:pointer;font-weight:800;color:var(--green);font-size
         <li>“Hide postage, fees &amp; adjustments” removes service codes (POST, DOT, M, BANK CHARGES, AMAZONFEE, CRUK, …) and lowercase internal notes such as “wrongly marked”.</li>
       </ul>
     </div>
+    <div class="card wide" id="cite">
+      <h3>Data source &amp; citation</h3>
+      <p class="sub">All figures on this page are computed from the public UCI Online Retail dataset: every transaction of a UK-based online gift retailer (many customers are wholesalers) from 1 Dec 2010 to 9 Dec 2011. The data are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</p>
+      <p class="minih" style="margin-top:12px">Dataset</p>
+      <p style="margin:0 0 10px">Chen, D. (2015). <i>Online Retail</i> [Dataset]. UCI Machine Learning Repository. <a href="https://doi.org/10.24432/C5BW33" target="_blank" rel="noopener">https://doi.org/10.24432/C5BW33</a></p>
+      <p class="minih">Paper introducing the dataset</p>
+      <p style="margin:0 0 10px">Chen, D., Sain, S. L., &amp; Guo, K. (2012). Data mining for the online retail industry: A case study of RFM model-based customer segmentation using data mining. <i>Journal of Database Marketing &amp; Customer Strategy Management, 19</i>(3), 197–208. <a href="https://doi.org/10.1057/dbm.2012.17" target="_blank" rel="noopener">https://doi.org/10.1057/dbm.2012.17</a></p>
+      <details class="more"><summary>BibTeX</summary>
+<pre class="formula" style="white-space:pre;margin-top:8px">@misc{chen2015onlineretail,
+  author       = {Chen, Daqing},
+  title        = {Online Retail},
+  year         = {2015},
+  howpublished = {UCI Machine Learning Repository},
+  doi          = {10.24432/C5BW33},
+  note         = {License: CC BY 4.0}
+}
+
+@article{chen2012datamining,
+  author  = {Chen, Daqing and Sain, Sai Laing and Guo, Kun},
+  title   = {Data mining for the online retail industry: A case study of
+             {RFM} model-based customer segmentation using data mining},
+  journal = {Journal of Database Marketing \& Customer Strategy Management},
+  volume  = {19},
+  number  = {3},
+  pages   = {197--208},
+  year    = {2012},
+  doi     = {10.1057/dbm.2012.17}
+}</pre></details>
+      <p class="sub" style="margin:12px 0 0">Analysis: Roujin An, course project for Applied Statistics &amp; Data Science I (EN.553.413/613). Charts built with <a href="https://d3js.org" target="_blank" rel="noopener">D3.js</a>.</p>
+    </div>
   </div>
 </div></section>
 </main>
-<footer><div class="wrap">Built from the notebook “Online Retail Transactions — Analysis” (Roujin An). Data: Daqing Chen, UCI Machine Learning Repository (2015), CC BY 4.0.</div></footer>
+<footer><div class="wrap">Analysis and design: Roujin An, from the notebook “Online Retail Transactions — Analysis”. Data: Chen, D. (2015). <i>Online Retail</i> [Dataset]. UCI Machine Learning Repository. <a href="https://doi.org/10.24432/C5BW33" target="_blank" rel="noopener">doi:10.24432/C5BW33</a>. Licensed CC BY 4.0. <a href="#cite">Full citation</a>.</div></footer>
 </div><!-- /content -->
 <div id="tip"></div>
 

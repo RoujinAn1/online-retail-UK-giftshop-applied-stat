@@ -105,9 +105,19 @@ To change the design or add a chart, edit `src/template.html`, then run
   membership can differ slightly from the notebook run, which used scikit-learn's
   default randomized solver without a seed.
 
-## Credits
+## Credits and citation
 
-- Data: Daqing Chen, *Online Retail*, UCI Machine Learning Repository (2015),
-  https://archive.ics.uci.edu/dataset/352/online-retail (CC BY 4.0).
-- D3.js v7.9.0, ISC license (`src/vendor/LICENSE-d3.txt`).
-- Fonts: Fraunces and Figtree, SIL Open Font License (`src/vendor/fonts/`).
+**Dataset** (CC BY 4.0):
+Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33
+
+**Paper introducing the dataset:**
+Chen, D., Sain, S. L., & Guo, K. (2012). Data mining for the online retail industry:
+A case study of RFM model-based customer segmentation using data mining.
+*Journal of Database Marketing & Customer Strategy Management, 19*(3), 197–208. https://doi.org/10.1057/dbm.2012.17
+
+BibTeX for both is in the website's Methods section ("Data source & citation").
+
+**Analysis:** Roujin An, course project for Applied Statistics & Data Science I (EN.553.413/613).
+
+**Software:** D3.js v7.9.0, ISC license (`src/vendor/LICENSE-d3.txt`).
+Fonts: Fraunces and Figtree, SIL Open Font License (`src/vendor/fonts/`).
